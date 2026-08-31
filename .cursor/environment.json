@@ -1,0 +1,4 @@
+{
+  "name": "Handy",
+  "install": "bash .cursor/install.sh"
+}
