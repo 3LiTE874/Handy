@@ -1,0 +1,12 @@
+{
+  "name": "Handy (Tauri + Rust + React)",
+  "user": "ubuntu",
+  "install": "bash ./.cursor/install.sh",
+  "terminals": [
+    {
+      "name": "vite-dev-server",
+      "command": "export PATH=\"$HOME/.bun/bin:$PATH\"; bun run dev"
+    }
+  ],
+  "ports": [1420]
+}
